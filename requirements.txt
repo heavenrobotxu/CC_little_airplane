@@ -1,0 +1,5 @@
+# No external Python packages required - uses built-in tkinter
+# Optional Python packages for enhanced HTTP proxy support:
+# - PySocks (install via: pip3 install PySocks)
+# System dependencies:
+# - shadowsocks-libev (install via: sudo apt-get install shadowsocks-libev)

@@ -1,0 +1,38 @@
+Shadowsocks Client v1.2.0 安装说明
+==========================
+
+新版本特性:
+- 🚀 大幅提升并发性能：支持5000并发连接（从1000提升）
+- 📈 优化缓冲区大小：128KB缓冲区提高吞吐量
+- 🔧 修复长时间运行时的"Too many open files"错误
+- 📊 添加系统资源监控和自动优化
+- 🛡️ 改进的连接管理和内存清理
+- 🔍 新增系统检查工具和高并发配置建议
+
+系统要求:
+- Ubuntu 18.04 或更高版本
+- Python 3.6 或更高版本
+
+安装步骤:
+
+方法一: 系统安装（推荐）
+1. sudo ./install.sh
+
+方法二: 直接运行
+1. ./shadowsocks-client
+   或者
+   ./run.sh
+
+手动安装依赖（如果需要）:
+sudo apt-get install shadowsocks-libev python3 python3-tk
+
+使用说明:
+1. 启动程序后，在界面中配置 Shadowsocks 服务器信息
+2. 选择代理协议（SOCKS5 或 HTTP）
+3. 点击"连接"按钮
+4. 配置系统代理指向本地端口
+5. 使用"系统检查"按钮检查系统配置
+6. 如需命令行系统检查：python3 system_check.py
+
+技术支持:
+如遇问题请查看 README.md 文件
